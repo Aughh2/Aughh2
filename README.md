@@ -12,3 +12,4 @@ I spend a lot of time exploring new technologies and concepts, practicing, and f
   Full-stack project with a custom backend and real-time networking.
   [Trailer](https://www.youtube.com/watch?v=LxcQ_WX3LXc) [Client4Win](https://augh222.itch.io/sketcho)
 - [**aeslock**](https://github.com/Aughh2/aeslock) - An educational Go CLI project exploring the standard library and authenticated encryption (AES-GCM).
+- [**optipool**](https://github.com/Aughh2/optipool) - A fixed-size buffer pool, safe for concurrent use. Preallocates all buffers up front and never allocates afterwards. Suitable for running with GOGC=off.
